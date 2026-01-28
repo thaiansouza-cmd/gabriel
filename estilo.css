@@ -1,0 +1,54 @@
+h1{
+text-align: center;
+color: cadetblue;
+}
+div{
+text-align: center
+
+}
+p{
+font-size: 25px;
+text-indent: 4em;
+
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  background-color: #222;
+  padding: 20px 0;          
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center; 
+  gap: 50px;               
+}
+
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 19px;         
+  padding: 20px 30px;      
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  background-color: #555;
+  border-radius: 8px;
+ }
+ body {
+  background-image: url("oo.png");
+  background-position: center;   
+  background-repeat: no-repeat;  
+  background-size: cover;        
+}
+
+
+
